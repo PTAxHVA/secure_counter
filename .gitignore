@@ -1,0 +1,12 @@
+# Sui / Move build artifacts
+build/
+.sui/
+**/.sui/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
